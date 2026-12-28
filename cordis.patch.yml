@@ -1,0 +1,14 @@
+# dsh-model-favorites bundle patch.
+#
+# One Loader row owns both halves of this plugin:
+#   - Host half: `index.js` (favorites storage domain, same-origin API, agent tool)
+#   - Client half: `client.js` (the composer model selector, declared through
+#     package.json `dsh.client`)
+#
+# The Client half registers into the `conversation.input.model` seat at
+# priority -2, so it replaces the shipped selector (priority 0) and the
+# optional reasoning-slider plugin (priority -1). Removing this bundle restores
+# whichever occupant was active before.
+- insert:
+    - id: model-favorites
+      name: dsh-model-favorites

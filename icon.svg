@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Model favorites">
+  <defs>
+    <linearGradient id="mf-star" x1="14" y1="10" x2="52" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8FA8FF"/>
+      <stop offset="0.55" stop-color="#4D6BFE"/>
+      <stop offset="1" stop-color="#2C43C4"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M32.00 8.50 L38.35 24.76 L55.78 25.77 L42.27 36.84 L46.69 53.73 L32.00 44.30 L17.31 53.73 L21.73 36.84 L8.22 25.77 L25.65 24.76 Z"
+    fill="url(#mf-star)"
+    stroke="url(#mf-star)"
+    stroke-width="3"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+</svg>
